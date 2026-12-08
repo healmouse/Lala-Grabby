@@ -1,0 +1,13 @@
+C:\Users\james\OneDrive\Documents\SlappyGrabby-Lala\source\bin\Release\GrabbySlappy.deps.json
+C:\Users\james\OneDrive\Documents\SlappyGrabby-Lala\source\bin\Release\GrabbySlappy.dll
+C:\Users\james\OneDrive\Documents\SlappyGrabby-Lala\source\bin\Release\GrabbySlappy.pdb
+C:\Users\james\OneDrive\Documents\SlappyGrabby-Lala\source\bin\Release\NAudio.Core.dll
+C:\Users\james\OneDrive\Documents\SlappyGrabby-Lala\source\bin\Release\NAudio.WinMM.dll
+C:\Users\james\OneDrive\Documents\SlappyGrabby-Lala\source\obj\Release\GrabbySlappy.csproj.AssemblyReference.cache
+C:\Users\james\OneDrive\Documents\SlappyGrabby-Lala\source\obj\Release\GrabbySlappy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\james\OneDrive\Documents\SlappyGrabby-Lala\source\obj\Release\GrabbySlappy.AssemblyInfoInputs.cache
+C:\Users\james\OneDrive\Documents\SlappyGrabby-Lala\source\obj\Release\GrabbySlappy.AssemblyInfo.cs
+C:\Users\james\OneDrive\Documents\SlappyGrabby-Lala\source\obj\Release\GrabbySlappy.csproj.CoreCompileInputs.cache
+C:\Users\james\OneDrive\Documents\SlappyGrabby-Lala\source\obj\Release\GrabbySl.43CAEF83.Up2Date
+C:\Users\james\OneDrive\Documents\SlappyGrabby-Lala\source\obj\Release\GrabbySlappy.dll
+C:\Users\james\OneDrive\Documents\SlappyGrabby-Lala\source\obj\Release\GrabbySlappy.pdb
