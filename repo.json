@@ -1,0 +1,23 @@
+[
+  {
+    "Author": "healmouse",
+    "Name": "GrabbySlappy",
+    "InternalName": "GrabbySlappy",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Lalafell-enabled build of GrabbySlappy.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/healmouse/Lala-Grabby",
+    "DalamudApiLevel": 14,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "GrabbySlappy with Lalafell support.",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/healmouse/Lala-Grabby/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/healmouse/Lala-Grabby/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/healmouse/Lala-Grabby/releases/latest/download/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1796762520
+  }
+]
